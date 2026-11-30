@@ -3064,7 +3064,9 @@ function _venueForNative(loc){
     website: normalizeUrl(loc.website || ""),
     lat: Number(loc.lat || 0),
     lng: Number(loc.lng || 0),
-    imageUrl: String(loc.imageUrl || "")
+    imageUrl: loc.imageUrl
+      ? new URL(loc.imageUrl, document.baseURI).href
+      : ""
   };
 }
   
