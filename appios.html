@@ -1646,6 +1646,63 @@ body.ss-embed #locateBtn,
 body.ss-embed #resetBtn {
     display: none !important;
 }
+
+/* =========================================
+   BREW BREAK — IOS MOMENT NAVIGATION
+========================================= */
+
+body.ss-embed #filters {
+    top: 60px !important;
+    left: 0 !important;
+    right: 0 !important;
+    width: 100% !important;
+    padding: 6px 16px 12px !important;
+    box-sizing: border-box;
+    background: #2A211D !important;
+}
+
+body.ss-embed #filters-main {
+    width: 100% !important;
+    max-width: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+}
+
+body.ss-embed #moment-bar {
+    display: flex !important;
+    align-items: center;
+    justify-content: space-between;
+    gap: 7px;
+    width: 100% !important;
+    padding: 0 !important;
+    margin: 0 !important;
+}
+
+body.ss-embed #moment-bar .moment-pill {
+    flex: 1;
+    min-width: 0;
+    height: 34px;
+    padding: 0 8px;
+    border-radius: 999px;
+
+    background: #40312B;
+    color: #EADDD4;
+
+    border: 1px solid rgba(198, 165, 143, 0.14);
+
+    font-size: 12px;
+    font-weight: 500;
+    white-space: nowrap;
+
+    box-shadow: none;
+}
+
+body.ss-embed #moment-bar .moment-pill.active {
+    background: #E3C7B3;
+    color: #2A211D;
+    border-color: transparent;
+    font-weight: 600;
+}
     
 </style>
 
