@@ -554,7 +554,6 @@ body.venue-detail-open #panel-body {
   display: flex;
   align-items: center;
   justify-content: space-between;
-
   gap: 10px;
 }
 
@@ -655,7 +654,7 @@ body.venue-detail-open #panel-body {
 
   color: #FFF9F3;
 
-  font-size: 23px;
+  font-size: 18px;
   font-weight: 650;
 
   line-height: 1.16;
@@ -1716,6 +1715,196 @@ body.ss-embed #moment-bar .moment-pill.active {
 
 body.ss-embed #moment-bar .moment-pill::after {
     display: none !important;
+}
+
+/* =========================================
+   BREW BREAK — PREMIUM CAFÉ BROWSER
+========================================= */
+
+#results .map-summary-card {
+  padding: 14px 0 20px;
+  margin: 0;
+  background: transparent;
+  border: none;
+  box-shadow: none;
+}
+
+#results .map-summary-eyebrow {
+  color: #C6A58F;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .17em;
+  text-transform: uppercase;
+  margin-bottom: 9px;
+}
+
+#results .map-summary-title {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 27px;
+  font-weight: 400;
+  line-height: 1.18;
+  letter-spacing: -.035em;
+  color: #FFF9F3;
+  margin: 0;
+}
+
+.map-summary-count {
+  color: #BBA99D;
+  font-size: 12px;
+  line-height: 1.5;
+  margin-top: 7px;
+}
+
+.map-summary-count:empty {
+  display: none;
+}
+
+/* =========================================
+   CAFÉ LIST
+========================================= */
+
+#results .venue-browser {
+  margin: 0;
+  padding: 0;
+}
+
+#results .venue-browser-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+#results .venue-browse-card {
+  display: grid;
+  grid-template-columns: 78px minmax(0, 1fr) 14px;
+  align-items: center;
+  gap: 13px;
+
+  width: 100%;
+  padding: 15px 0;
+  margin: 0;
+
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid rgba(227,199,179,.12);
+  border-radius: 0;
+  box-shadow: none;
+
+  text-align: left;
+  color: #FFF9F3;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+
+  transition: opacity .18s ease;
+}
+
+#results .venue-browse-card:active {
+  opacity: .65;
+}
+
+#results .venue-browse-card:last-child {
+  border-bottom: none;
+}
+
+/* =========================================
+   CAFÉ THUMBNAILS
+========================================= */
+
+.venue-browse-thumbnail {
+  position: relative;
+  width: 78px;
+  height: 88px;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #49372F;
+}
+
+.venue-browse-thumbnail img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.venue-thumbnail-placeholder {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 23px;
+  color: #C6A58F;
+}
+
+/* =========================================
+   CAFÉ INFORMATION
+========================================= */
+
+.venue-browse-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-width: 0;
+  gap: 6px;
+}
+
+#results .venue-browse-name {
+  font-size: 16px;
+  font-weight: 650;
+  line-height: 1.25;
+  letter-spacing: -.025em;
+  color: #FFF9F3;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+#results .venue-browse-meta {
+  font-size: 11.5px;
+  font-weight: 400;
+  line-height: 1.4;
+  color: #BBA99D;
+  margin: 0;
+}
+
+#results .venue-browse-arrow {
+  font-size: 23px;
+  font-weight: 300;
+  line-height: 1;
+  color: #B59A87;
+  margin: 0;
+}
+
+/* =========================================
+   MOMENT TAGS
+========================================= */
+
+#results .venue-browse-moments {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 5px;
+  margin: 2px 0 0;
+}
+
+#results .venue-moment-tag {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 4px 9px;
+
+  background: rgba(198,165,143,.10);
+  border: 1px solid rgba(198,165,143,.12);
+  border-radius: 20px;
+
+  color: #D5B39C;
+  font-size: 10px;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: .01em;
+  text-transform: capitalize;
 }
     
 </style>
@@ -3276,9 +3465,9 @@ function renderList(data) {
      SUMMARY COPY
   ----------------------------- */
 
-  let eyebrow = "Explore NYC";
-  let title = `${data.length} coffee spots`;
-  let copy = "Explore the map or browse the spots below.";
+  let eyebrow = "EXPLORE NYC";
+  let title = "Find your coffee spot.";
+  let copy = `${data.length} cafés to explore`;
 
   if (currentMoment !== "all") {
 
@@ -3327,83 +3516,76 @@ function renderList(data) {
   const venueCards = data.map(loc => {
 
     const distance = _distanceLabelForVenue(loc);
-
+  
     const meta = [
       loc.neighborhood,
       distance
     ]
       .filter(Boolean)
       .join(" • ");
-
+  
     const moments = Array.isArray(loc.moments)
       ? loc.moments
       : [];
-
+  
     const momentTags = moments.map(moment => `
       <span class="venue-moment-tag">
         ${moment}
       </span>
     `).join("");
-
-
+  
     return `
       <button
         class="venue-browse-card"
         type="button"
         data-browse-venue="${loc.id}"
       >
-
-        <div class="venue-browse-top">
-
+  
+        <div class="venue-browse-thumbnail">
+  
+          <span class="venue-thumbnail-placeholder">
+            ☕
+          </span>
+  
+          ${loc.imageUrl ? `
+            <img
+              src="${loc.imageUrl}"
+              alt=""
+              loading="lazy"
+              decoding="async"
+              onerror="this.style.display='none'"
+            >
+          ` : ""}
+  
+        </div>
+  
+        <div class="venue-browse-content">
+  
           <div class="venue-browse-name">
             ${loc.name || ""}
           </div>
-
-          <div class="venue-browse-arrow">
-            →
-          </div>
-
-        </div>
-
-        ${meta
-          ? `
+  
+          ${meta ? `
             <div class="venue-browse-meta">
               ${meta}
             </div>
-          `
-          : ""
-        }
-        
-        ${loc.address
-          ? `
-            <div class="venue-browse-address">
-              ${loc.address}
-            </div>
-          `
-          : ""
-        }
-        
-        ${loc.moment_note
-          ? `
-            <div class="venue-browse-note">
-              ${loc.moment_note}
-            </div>
-          `
-          : ""
-        }
-
-        ${momentTags
-          ? `
+          ` : ""}
+  
+          ${momentTags ? `
             <div class="venue-browse-moments">
               ${momentTags}
             </div>
-          `
-          : ""
-        }
-
+          ` : ""}
+  
+        </div>
+  
+        <div class="venue-browse-arrow">
+          ›
+        </div>
+  
       </button>
     `;
-
+  
   }).join("");
 
 
@@ -3422,6 +3604,10 @@ results.innerHTML = `
 
     <div class="map-summary-title">
       ${title}
+    </div>
+
+    <div class="map-summary-count">
+      ${currentMoment === "all" ? copy : ""}
     </div>
 
   </div>
