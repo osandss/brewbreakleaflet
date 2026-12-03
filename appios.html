@@ -1648,22 +1648,27 @@ body.ss-embed #resetBtn {
 }
 
 /* =========================================
-   BREW BREAK — IOS MOMENT NAVIGATION
+   BREW BREAK — COMPACT IOS MOMENT NAVIGATION
 ========================================= */
 
 body.ss-embed #filters {
-    top: 60px !important;
+    top: 0 !important;
     left: 0 !important;
     right: 0 !important;
+
     width: 100% !important;
-    padding: 6px 16px 12px !important;
+    height: 52px;
+
+    padding: 11px 64px 7px 16px !important;
     box-sizing: border-box;
+
     background: #2A211D !important;
 }
 
 body.ss-embed #filters-main {
     width: 100% !important;
     max-width: none !important;
+
     padding: 0 !important;
     margin: 0 !important;
 }
@@ -1672,25 +1677,30 @@ body.ss-embed #moment-bar {
     display: flex !important;
     align-items: center;
     justify-content: space-between;
-    gap: 7px;
+
+    gap: 5px;
+
     width: 100% !important;
     padding: 0 !important;
     margin: 0 !important;
 }
 
 body.ss-embed #moment-bar .moment-pill {
-    flex: 1;
+    flex: 1 1 0;
     min-width: 0;
+
     height: 34px;
-    padding: 0 8px;
+    padding: 0 3px;
+
     border-radius: 999px;
+    box-sizing: border-box;
 
     background: #40312B;
     color: #EADDD4;
 
     border: 1px solid rgba(198, 165, 143, 0.14);
 
-    font-size: 12px;
+    font-size: 11px;
     font-weight: 500;
     white-space: nowrap;
 
@@ -1700,8 +1710,15 @@ body.ss-embed #moment-bar .moment-pill {
 body.ss-embed #moment-bar .moment-pill.active {
     background: #E3C7B3;
     color: #2A211D;
+
     border-color: transparent;
     font-weight: 600;
+}
+
+/* Remove old active underline */
+
+body.ss-embed #moment-bar .moment-pill::after {
+    display: none !important;
 }
     
 </style>
