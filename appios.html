@@ -827,7 +827,7 @@ body.venue-detail-open #panel-body {
 
 .selected-venue-card {
   position: relative;
-  padding: 0 0 26px;
+  padding: 0 0 16px;
 }
 
 /* =========================================================
@@ -837,7 +837,7 @@ body.venue-detail-open #panel-body {
 .selected-venue-image-wrap {
   position: relative;
   width: 100%;
-  height: 190px;
+  height: 160px;
   margin-top: 0;
   overflow: hidden;
 
@@ -899,7 +899,7 @@ body.venue-detail-open #panel-body {
 .selected-venue-content {
   position: relative;
   z-index: 2;
-  padding: 20px 22px 0;
+  padding: 14px 18px 0;
 }
 
 .selected-venue-top {
@@ -918,7 +918,7 @@ body.venue-detail-open #panel-body {
 
   color: #FFF9F3;
   font-family: Georgia, serif;
-  font-size: 28px;
+  font-size: 25px;
   font-weight: 400;
 
   line-height: 1.15;
@@ -926,7 +926,7 @@ body.venue-detail-open #panel-body {
 }
 
 .selected-venue-meta {
-  margin-top: 8px;
+  margin-top: 5px;
 
   color: #C6A58F;
   font-size: 12px;
@@ -935,7 +935,7 @@ body.venue-detail-open #panel-body {
 }
 
 .selected-venue-address {
-  margin-top: 5px;
+  margin-top: 3px;
 
   color: #C9B9AE;
   font-size: 12px;
@@ -945,12 +945,12 @@ body.venue-detail-open #panel-body {
 
 .selected-venue-note {
   max-width: none;
-  margin-top: 14px;
+  margin-top: 10px;
 
   color: #EADDD4;
   font-size: 13px;
   font-weight: 400;
-  line-height: 1.6;
+  line-height: 1.45;
 }
 
 
@@ -963,7 +963,7 @@ body.venue-detail-open #panel-body {
   flex-wrap: wrap;
 
   gap: 6px;
-  margin-top: 14px;
+  margin-top: 10px;
 }
 
 .selected-venue-moment {
@@ -989,19 +989,20 @@ body.venue-detail-open #panel-body {
   text-transform: capitalize;
 }
 
+
 /* =========================================
    VENUE DETAILS — ALWAYS VISIBLE
 ========================================= */
 
 .selected-venue-details {
-  margin-top: 22px;
-  padding-top: 18px;
+  margin-top: 14px;
+  padding-top: 12px;
 
   border-top: 1px solid rgba(227, 199, 179, .12);
 }
 
 .selected-details-heading {
-  margin-bottom: 12px;
+  margin-bottom: 8px;
 
   color: #FFF9F3;
   font-size: 14px;
@@ -1013,15 +1014,15 @@ body.venue-detail-open #panel-body {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
 
-  gap: 10px 14px;
+  gap: 6px 12px;
 }
 
 .selected-details-item {
   display: flex;
   align-items: center;
-  gap: 9px;
+  gap: 8px;
 
-  padding: 3px 0;
+  padding: 2px 0;
 
   border: 0;
   background: transparent;
@@ -1044,7 +1045,7 @@ body.venue-detail-open #panel-body {
   border-radius: 50%;
   background: #C6A58F;
 }
-  
+
 
 /* -------------------------
    QUICK ACTIONS
@@ -1054,8 +1055,8 @@ body.venue-detail-open #panel-body {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
 
-  gap: 9px;
-  margin-top: 22px;
+  gap: 8px;
+  margin-top: 14px;
 }
 
 .selected-venue-secondary {
@@ -1109,9 +1110,9 @@ body.venue-detail-open #panel-body {
   -webkit-appearance: none;
 
   width: 100%;
-  min-height: 50px;
+  min-height: 46px;
 
-  margin-top: 10px;
+  margin-top: 8px;
   padding: 0 18px;
   box-sizing: border-box;
 
@@ -1164,7 +1165,7 @@ body.venue-detail-open #panel-body {
 .selected-venue-card.no-image .selected-venue-content {
   position: relative;
 
-  padding-top: 15px;
+  padding-top: 14px;
 }
 
 .selected-venue-card.no-image .selected-fav {
@@ -1172,17 +1173,18 @@ body.venue-detail-open #panel-body {
 
   flex: 0 0 auto;
 
-  width: 36px;
-  height: 36px;
-  background: rgba(61, 47, 41, .055);
-  border-color: rgba(61, 47, 41, .07);
-  color: rgba(61, 47, 41, .36);
+  width: 44px;
+  height: 44px;
+
+  background: #40312B;
+  border-color: rgba(198,165,143,.18);
+  color: #FFF9F3;
 
   box-shadow: none;
 }
 
 .selected-venue-card.no-image .selected-fav.is-fav {
-  color: #30241F;
+  color: #E8A47C;
 }
 
 
@@ -1193,10 +1195,11 @@ body.venue-detail-open #panel-body {
 .fav-btn {
   z-index: 3;
   appearance: none;
+  -webkit-appearance: none;
   padding: 2px;
 
-  color: #B6BAC8;
-  font-size: 19px;
+  color: #E3C7B3;
+  font-size: 22px;
   line-height: 1;
   cursor: pointer;
 
@@ -1210,7 +1213,16 @@ body.venue-detail-open #panel-body {
 }
 
 .fav-btn.is-fav {
-  color: #1F2237;
+  color: #E8A47C;
+}
+
+.selected-venue-card .fav-btn.selected-fav {
+  padding: 0;
+  color: #FFF9F3;
+}
+
+.selected-venue-card .fav-btn.selected-fav.is-fav {
+  color: #E8A47C;
 }
 
 
@@ -1931,6 +1943,30 @@ body.ss-embed #moment-bar .moment-pill::after {
   letter-spacing: .01em;
 
   text-transform: capitalize;
+}
+
+/* =========================================================
+   VENUE DETAIL — FINAL COLOR CORRECTIONS
+========================================================= */
+
+body.venue-detail-open .selected-venue-note {
+  color: #EADDD4;
+}
+
+body.venue-detail-open .selected-venue-meta {
+  color: #C6A58F;
+}
+
+body.venue-detail-open .selected-venue-address {
+  color: #C9B9AE;
+}
+
+body.venue-detail-open .selected-venue-card .fav-btn.selected-fav {
+  color: #FFF9F3;
+}
+
+body.venue-detail-open .selected-venue-card .fav-btn.selected-fav.is-fav {
+  color: #E8A47C;
 }
     
 </style>
