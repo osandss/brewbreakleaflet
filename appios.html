@@ -827,34 +827,28 @@ body.venue-detail-open #panel-body {
 
 .selected-venue-card {
   position: relative;
-  padding: 0 0 22px;
+  padding: 0 0 26px;
 }
-
 
 /* =========================================================
    SELECTED VENUE IMAGE
-   Map → photo → espresso
 ========================================================= */
 
 .selected-venue-image-wrap {
   position: relative;
   width: 100%;
-  height: 240px;
+  height: 190px;
   margin-top: 0;
   overflow: hidden;
 
   border: 0;
   border-radius: 0;
   box-shadow: none;
-  background: transparent;
+  background: #40312B;
 }
-
-
-/* Café photo */
 
 .selected-venue-image {
   display: block;
-
   width: 100%;
   height: 100%;
 
@@ -865,41 +859,38 @@ body.venue-detail-open #panel-body {
   mask-image: none;
 }
 
-    
 /* Favorite button over photo */
 
 .selected-fav {
   position: absolute;
-  top: 48px;
-  right: 16px;
+  top: 42px;
+  right: 18px;
   z-index: 2;
 
-  width: 38px;
-  height: 38px;
+  width: 44px;
+  height: 44px;
 
   display: flex;
   align-items: center;
   justify-content: center;
   padding: 0;
 
-  border: 1px solid rgba(255,255,255,.22);
+  border: 1px solid rgba(255,249,243,.18);
   border-radius: 50%;
 
-  background: rgba(42, 33, 29, .54);
+  background: rgba(42,33,29,.72);
   color: #FFF9F3;
-  font-size: 19px;
+  font-size: 22px;
 
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
 
-  box-shadow:
-    0 4px 14px rgba(42, 33, 29, .16);
+  box-shadow: none;
 }
 
 .selected-fav.is-fav {
   color: #E8A47C;
 }
-
 
 /* -------------------------
    CONTENT
@@ -908,14 +899,12 @@ body.venue-detail-open #panel-body {
 .selected-venue-content {
   position: relative;
   z-index: 2;
-
-  padding: 14px 20px 0;
+  padding: 20px 22px 0;
 }
 
 .selected-venue-top {
   display: flex;
   align-items: flex-start;
-
   gap: 14px;
 }
 
@@ -928,40 +917,40 @@ body.venue-detail-open #panel-body {
   margin: 0;
 
   color: #FFF9F3;
-  font-size: 19px;
-  font-weight: 700;
+  font-family: Georgia, serif;
+  font-size: 28px;
+  font-weight: 400;
 
-  line-height: 1.2;
-  letter-spacing: -.025em;
+  line-height: 1.15;
+  letter-spacing: -.035em;
 }
 
 .selected-venue-meta {
-  margin-top: 6px;
-  color: rgba(61, 47, 41, .50);
+  margin-top: 8px;
 
-  font-size: 12px;
-  font-weight: 550;
-  line-height: 1.3;
-}
-
-.selected-venue-address {
-  margin-top: 5px;
-  color: rgba(255, 249, 243, .88);
-
+  color: #C6A58F;
   font-size: 12px;
   font-weight: 500;
   line-height: 1.4;
 }
 
-.selected-venue-note {
-  max-width: 340px;
-  margin-top: 9px;
+.selected-venue-address {
+  margin-top: 5px;
 
-  color: rgba(61, 47, 41, .68);
-
+  color: #C9B9AE;
   font-size: 12px;
-  font-weight: 450;
-  line-height: 1.45;
+  font-weight: 400;
+  line-height: 1.4;
+}
+
+.selected-venue-note {
+  max-width: none;
+  margin-top: 14px;
+
+  color: #EADDD4;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.6;
 }
 
 
@@ -974,27 +963,30 @@ body.venue-detail-open #panel-body {
   flex-wrap: wrap;
 
   gap: 6px;
-  margin-top: 12px;
+  margin-top: 14px;
 }
 
 .selected-venue-moment {
-  min-height: 25px;
-
   display: inline-flex;
   align-items: center;
 
-  padding: 0 10px;
+  min-height: 25px;
+  padding: 3px 11px;
+  box-sizing: border-box;
+
   border-radius: 999px;
-  background: rgba(61, 47, 41, .065);
 
-  border: 1px solid rgba(61, 47, 41, .055);
-  color: rgba(61, 47, 41, .68);
+  background: rgba(198, 165, 143, .10);
+  border: 1px solid rgba(198, 165, 143, .16);
 
-  font-size: 9.5px;
-  font-weight: 700;
+  color: #E3C7B3;
 
-  letter-spacing: .055em;
-  text-transform: uppercase;
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 1.2;
+
+  letter-spacing: 0;
+  text-transform: capitalize;
 }
 
 /* =========================================
@@ -1002,48 +994,53 @@ body.venue-detail-open #panel-body {
 ========================================= */
 
 .selected-venue-details {
-  margin-top: 20px;
-  padding-top: 0;
-  border-top: none;
+  margin-top: 22px;
+  padding-top: 18px;
+
+  border-top: 1px solid rgba(227, 199, 179, .12);
 }
 
 .selected-details-heading {
-  margin-bottom: 2px;
+  margin-bottom: 12px;
+
   color: #FFF9F3;
-  font-size: 15px;
+  font-size: 14px;
   font-weight: 600;
-  letter-spacing: -.2px;
+  letter-spacing: -.01em;
 }
 
 .selected-details-list {
-  display: flex;
-  flex-direction: column;
-  gap: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+
+  gap: 10px 14px;
 }
 
 .selected-details-item {
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 9px;
 
-  padding: 10px 2px;
+  padding: 3px 0;
 
   border: 0;
-  border-bottom: 1px solid rgba(255, 249, 243, .09);
-  border-radius: 0;
-
   background: transparent;
 
-  color: rgba(255, 249, 243, .80);
-  font-size: 13px;
-  line-height: 1.45;
+  color: #EADDD4;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.4;
+
+  overflow-wrap: anywhere;
 }
 
 .selected-details-dot {
-  flex: 0 0 6px;
-  width: 6px;
-  height: 6px;
-  margin-top: 7px;
+  flex: 0 0 5px;
+
+  width: 5px;
+  height: 5px;
+  margin: 0;
+
   border-radius: 50%;
   background: #C6A58F;
 }
@@ -1055,35 +1052,38 @@ body.venue-detail-open #panel-body {
 
 .selected-venue-actions {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
 
-  gap: 8px;
-  margin-top: 16px;
+  gap: 9px;
+  margin-top: 22px;
 }
 
 .selected-venue-secondary {
   appearance: none;
   -webkit-appearance: none;
 
-  min-height: 40px;
+  min-height: 44px;
 
   display: flex;
   align-items: center;
   justify-content: center;
 
   padding: 0 12px;
+  box-sizing: border-box;
 
-  border: 1px solid rgba(61, 47, 41, .09);
-  border-radius: 14px;
+  border: 1px solid rgba(198, 165, 143, .16);
+  border-radius: 12px;
 
-  background: rgba(255, 250, 245, .52);
+  background: #40312B;
+  color: #FFF9F3;
 
-  color: #4A3931;
   font-family: inherit;
-
   font-size: 12px;
-  font-weight: 650;
+  font-weight: 500;
   text-decoration: none;
+
+  box-shadow: none;
+  cursor: pointer;
 
   transition:
     transform .15s ease,
@@ -1092,8 +1092,11 @@ body.venue-detail-open #panel-body {
 
 .selected-venue-secondary:active {
   transform: scale(.98);
+  background: #514037;
+}
 
-  background: rgba(255, 250, 245, .72);
+.selected-venue-secondary:only-child {
+  grid-column: 1 / -1;
 }
 
 
@@ -1106,52 +1109,47 @@ body.venue-detail-open #panel-body {
   -webkit-appearance: none;
 
   width: 100%;
-  min-height: 44px;
+  min-height: 50px;
 
   margin-top: 10px;
-  padding: 0 16px;
+  padding: 0 18px;
+  box-sizing: border-box;
 
   display: flex;
   align-items: center;
   justify-content: space-between;
 
   border: 0;
-  border-radius: 15px;
+  border-radius: 13px;
 
-  background: #30241F;
-
-  color: #FFF9F3;
+  background: #F1E5DC;
+  color: #2D231F;
 
   font-family: inherit;
-
-  font-size: 13px;
-  font-weight: 650;
+  font-size: 14px;
+  font-weight: 600;
 
   letter-spacing: -.01em;
 
-  box-shadow:
-    0 7px 18px rgba(48, 36, 31, .14),
-    inset 0 1px 0 rgba(255,255,255,.06);
-
+  box-shadow: none;
   cursor: pointer;
 
   transition:
     transform .15s ease,
-    box-shadow .15s ease;
+    background .15s ease;
 }
 
 .selected-venue-plan:active {
   transform: scale(.985);
-
-  box-shadow:
-    0 3px 10px rgba(48, 36, 31, .10);
+  background: #E3C7B3;
 }
 
 .selected-venue-plan-arrow {
   font-size: 17px;
   font-weight: 400;
+  line-height: 1;
 
-  opacity: .80;
+  opacity: .85;
 }
 
 
@@ -1465,20 +1463,23 @@ body.venue-detail-open
   appearance: none;
   -webkit-appearance: none;
 
-  width: 31px;
-  height: 31px;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  box-sizing: border-box;
 
   display: flex;
   align-items: center;
   justify-content: center;
 
   border-radius: 50%;
-  border: 1px solid rgba(255,255,255,.12);
-  background: rgba(42,33,29,.42);
+  border: 1px solid rgba(255,249,243,.18);
+
+  background: rgba(42,33,29,.72);
   color: #FFF9F3;
 
   font-family: inherit;
-  font-size: 17px;
+  font-size: 26px;
   font-weight: 400;
   line-height: 1;
 
@@ -1490,16 +1491,16 @@ body.venue-detail-open
 
 .selected-venue-image-wrap .selected-venue-back {
   position: absolute;
-  top: 48px;
-  left: 16px;
+  top: 42px;
+  left: 18px;
   z-index: 3;
 }
 
 .selected-venue-card.no-image .selected-venue-back {
-  margin: 14px 20px 0;
+  margin: 14px 22px 0;
 
-  background: rgba(255,249,243,.06);
-  border-color: rgba(255,249,243,.08);
+  background: #40312B;
+  border-color: rgba(198,165,143,.16);
 }
 
 /* =========================================
