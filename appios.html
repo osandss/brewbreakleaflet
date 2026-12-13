@@ -1056,7 +1056,7 @@ body.venue-detail-open #panel-body {
   grid-template-columns: repeat(2, minmax(0, 1fr));
 
   gap: 8px;
-  margin-top: 14px;
+  margin-top: 8px;
 }
 
 .selected-venue-secondary {
@@ -1112,7 +1112,7 @@ body.venue-detail-open #panel-body {
   width: 100%;
   min-height: 46px;
 
-  margin-top: 8px;
+  margin-top: 14px;
   padding: 0 18px;
   box-sizing: border-box;
 
@@ -4909,6 +4909,18 @@ const venueDetails = uniqueFeatures.length
           : ""
         }
         
+                <button
+          class="selected-venue-plan"
+          type="button"
+          data-plan-venue="${loc.id}"
+        >
+          <span>Plan Here</span>
+
+          <span class="selected-venue-plan-arrow">
+            →
+          </span>
+        </button>
+
         <div class="selected-venue-actions">
 
           ${web
@@ -4938,23 +4950,11 @@ const venueDetails = uniqueFeatures.length
 
         </div>
 
-        <button
-          class="selected-venue-plan"
-          type="button"
-          data-plan-venue="${loc.id}"
-        >
-          <span>Plan Here</span>
-
-          <span class="selected-venue-plan-arrow">
-            →
-          </span>
-        </button>
-
       </div>
 
     </div>
   `;
-}  
+} 
 
 /* ─── FILTER + APPLY ────────────────────────────────────────────── */
 function applyFiltersUnified(){
