@@ -1950,6 +1950,294 @@ body.venue-detail-open .selected-venue-card .fav-btn.selected-fav {
 body.venue-detail-open .selected-venue-card .fav-btn.selected-fav.is-fav {
   color: #E8A47C;
 }
+
+/* =========================================================
+   BREW BREAK — COMPACT VENUE DETAIL
+========================================================= */
+
+#results .compact-detail {
+  padding: 28px 18px 24px;
+  box-sizing: border-box;
+}
+
+/* ─── TOOLBAR ─── */
+
+.compact-detail .detail-toolbar {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr) 44px;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.compact-detail .detail-eyebrow {
+  color: #C6A58F;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: .16em;
+  text-align: center;
+}
+
+#results .compact-detail .selected-venue-back,
+#results .compact-detail .selected-fav {
+  position: static;
+  width: 44px;
+  height: 44px;
+  margin: 0;
+  padding: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #40312B;
+  border: 1px solid rgba(198,165,143,.16);
+  border-radius: 50%;
+
+  color: #FFF9F3;
+  box-shadow: none;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+
+#results .compact-detail .selected-venue-back {
+  font-size: 26px;
+}
+
+#results .compact-detail .selected-fav {
+  font-size: 24px;
+}
+
+#results .compact-detail .selected-fav.is-fav {
+  color: #E8A47C;
+}
+
+/* ─── CAFÉ IDENTITY ─── */
+
+#results .compact-detail .selected-venue-content {
+  padding: 0;
+}
+
+#results .compact-detail .selected-venue-top {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+#results .compact-detail .selected-venue-image-wrap {
+  flex: 0 0 86px;
+  width: 86px;
+  height: 92px;
+  margin: 0;
+
+  border-radius: 12px;
+  border: 1px solid rgba(198,165,143,.12);
+  box-sizing: border-box;
+
+  overflow: hidden;
+  background: #40312B;
+}
+
+#results .compact-detail .selected-venue-image-wrap::after {
+  display: none;
+}
+
+#results .compact-detail .selected-venue-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+#results .compact-detail .selected-venue-info {
+  flex: 1;
+  min-width: 0;
+}
+
+#results .compact-detail .selected-venue-name {
+  font-family: Georgia, serif;
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 1.15;
+  letter-spacing: -.035em;
+  color: #FFF9F3;
+  overflow-wrap: anywhere;
+}
+
+#results .compact-detail .selected-venue-meta {
+  margin-top: 6px;
+  color: #C6A58F;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+#results .compact-detail .selected-venue-address {
+  margin-top: 4px;
+  color: #C9B9AE;
+  font-size: 11.5px;
+  line-height: 1.4;
+}
+
+/* ─── PRIMARY ACTION ─── */
+
+#results .compact-detail .selected-venue-plan {
+  min-height: 48px;
+  margin-top: 18px;
+  padding: 0 15px;
+
+  background: #F1E5DC;
+  color: #2D231F;
+  border: none;
+  border-radius: 12px;
+
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.compact-detail .detail-plan-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.compact-detail .detail-plan-label svg {
+  flex-shrink: 0;
+}
+
+/* ─── SECONDARY ACTIONS ─── */
+
+#results .compact-detail .selected-venue-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 8px;
+}
+
+#results .compact-detail .selected-venue-secondary {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  min-height: 44px;
+  background: #40312B;
+  border: 1px solid rgba(198,165,143,.16);
+  border-radius: 11px;
+
+  color: #FFF9F3;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.compact-detail .selected-venue-secondary span {
+  color: #C6A58F;
+  font-size: 14px;
+}
+
+#results .compact-detail .selected-venue-secondary:only-child {
+  grid-column: 1 / -1;
+}
+
+/* ─── INFORMATION SECTIONS ─── */
+
+.compact-detail .detail-section {
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(227,199,179,.12);
+}
+
+.compact-detail .detail-section-heading {
+  margin-bottom: 12px;
+  color: #C6A58F;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: .13em;
+  line-height: 1.4;
+}
+
+/* ─── COFFEE MOMENTS ─── */
+
+.compact-detail .detail-moment-list {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.compact-detail .detail-moment-card {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+
+  padding: 10px;
+  background: #3B2D27;
+  border: 1px solid rgba(198,165,143,.14);
+  border-radius: 12px;
+}
+
+.compact-detail .detail-moment-icon {
+  flex: 0 0 38px;
+  width: 38px;
+  height: 38px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #514037;
+  border-radius: 10px;
+  color: #E3C7B3;
+}
+
+.compact-detail .detail-moment-copy {
+  flex: 1;
+  min-width: 0;
+}
+
+.compact-detail .detail-moment-title {
+  color: #FFF9F3;
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.compact-detail .detail-moment-description {
+  margin-top: 3px;
+  color: #C9B9AE;
+  font-size: 11.5px;
+  line-height: 1.4;
+}
+
+#results .compact-detail .selected-venue-note {
+  margin-top: 12px;
+  color: #EADDD4;
+  font-size: 12.5px;
+  font-weight: 400;
+  line-height: 1.55;
+}
+
+/* ─── CAFÉ DETAILS ─── */
+
+#results .compact-detail .selected-details-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px 12px;
+}
+
+#results .compact-detail .selected-details-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0;
+  color: #EADDD4;
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.compact-detail .detail-check {
+  flex-shrink: 0;
+  color: #C6A58F;
+  font-size: 13px;
+}
     
 </style>
 
@@ -4696,7 +4984,7 @@ window.SipSober?.sendVenuesToNative?.(data);
 
 }
 
-function renderSelectedVenue(loc){
+function renderSelectedVenue(loc) {
   const results = document.getElementById("results");
 
   if (!results || !loc) return;
@@ -4721,107 +5009,120 @@ function renderSelectedVenue(loc){
   const meta = [
     loc.neighborhood,
     distance
-  ]
-    .filter(Boolean)
-    .join(" • ");
+  ].filter(Boolean).join(" • ");
 
   const moments = Array.isArray(loc.moments)
     ? loc.moments
     : [];
 
-  const momentTags = moments
-    .map(moment => `
-      <span class="selected-venue-moment">
-        ${moment}
-      </span>
-    `)
-    .join("");
+  const momentDescriptions = {
+    quick: "Make time for a quick coffee.",
+    work: "Settle in and get things done.",
+    relax: "Slow down and take your time.",
+    social: "Catch up over a good coffee."
+  };
 
-  /* ---------------------------------
-   VENUE DETAILS — NO DUPLICATION
---------------------------------- */
+  const momentIcons = {
+    quick: `<path d="m13 2-9 12h7l-1 8 10-12h-7z"/>`,
+    work: `<rect x="3" y="4" width="18" height="13" rx="2"/><path d="M2 21h20"/>`,
+    relax: `<path d="M4 8h13v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M17 9h2a3 3 0 0 1 0 6h-2M3 22h16M8 2v3M13 2v3"/>`,
+    social: `<circle cx="9" cy="7" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M17 4a3 3 0 0 1 0 6M18 13a5 5 0 0 1 4 5v3"/>`
+  };
 
-const features = Array.isArray(loc.features)
-  ? loc.features
-  : [];
+  const momentCards = moments.map(moment => {
+    const key = String(moment).toLowerCase();
 
-const uniqueFeatures = [
-  ...new Set(
-    features
-      .filter(item => typeof item === "string")
-      .map(item => item.trim())
-      .filter(Boolean)
-  )
-];
+    return `
+      <div class="detail-moment-card">
 
-const venueDetails = uniqueFeatures.length
-  ? `
-    <div class="selected-details-heading">
-      The Details
-    </div>
-
-    <div class="selected-details-list">
-      ${uniqueFeatures.map(feature => `
-        <div class="selected-details-item">
-          <span class="selected-details-dot"></span>
-          <span>${feature}</span>
+        <div class="detail-moment-icon">
+          <svg width="21" height="21"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.5"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true">
+            ${momentIcons[key] || momentIcons.relax}
+          </svg>
         </div>
-      `).join("")}
-    </div>
-  `
-  : "";
 
-  
+        <div class="detail-moment-copy">
+          <div class="detail-moment-title">
+            ${moment}
+          </div>
+
+          ${momentDescriptions[key] ? `
+            <div class="detail-moment-description">
+              ${momentDescriptions[key]}
+            </div>
+          ` : ""}
+        </div>
+
+      </div>
+    `;
+  }).join("");
+
+  const features = Array.isArray(loc.features)
+    ? loc.features
+    : [];
+
+  const uniqueFeatures = [
+    ...new Set(
+      features
+        .filter(item => typeof item === "string")
+        .map(item => item.trim())
+        .filter(Boolean)
+    )
+  ];
+
   const hasImage =
     typeof loc.imageUrl === "string" &&
     loc.imageUrl.trim().length > 0;
 
   results.innerHTML = `
-    <div class="selected-venue-card ${hasImage ? "" : "no-image"}">
+    <div class="selected-venue-card compact-detail">
 
-      ${hasImage
-        ? `
-          <div class="selected-venue-image-wrap">
+      <div class="detail-toolbar">
 
-            <img
-              class="selected-venue-image"
-              src="${loc.imageUrl}"
-              alt="${loc.name || ""}"
-              loading="lazy"
-            >
+        <button
+          class="selected-venue-back"
+          type="button"
+          aria-label="Back to coffee spots"
+        >
+          ‹
+        </button>
 
-            <button
-              class="selected-venue-back"
-              type="button"
-              aria-label="Back to coffee spots"
-            >
-              ‹
-            </button>
+        <div class="detail-eyebrow">
+          THE COFFEE BREAK
+        </div>
 
-            <button
-              class="fav-btn selected-fav"
-              data-id="${loc.id}"
-              aria-label="Favorite"
-            >
-              ♡
-            </button>
+        <button
+          class="fav-btn selected-fav"
+          type="button"
+          data-id="${loc.id}"
+          aria-label="Favorite"
+        >
+          ♡
+        </button>
 
-          </div>
-        `
-        : `
-          <button
-            class="selected-venue-back"
-            type="button"
-            aria-label="Back to coffee spots"
-          >
-            ‹
-          </button>
-        `
-      }
+      </div>
 
       <div class="selected-venue-content">
 
         <div class="selected-venue-top">
+
+          ${hasImage ? `
+            <div class="selected-venue-image-wrap">
+              <img
+                class="selected-venue-image"
+                src="${loc.imageUrl}"
+                alt="${loc.name || ""}"
+                loading="lazy"
+              >
+            </div>
+          ` : ""}
 
           <div class="selected-venue-info">
 
@@ -4829,74 +5130,44 @@ const venueDetails = uniqueFeatures.length
               ${loc.name || ""}
             </div>
 
-            ${meta
-              ? `
-                <div class="selected-venue-meta">
-                  ${meta}
-                </div>
-              `
-              : ""
-            }
-            
-            ${loc.address
-              ? `
-                <div class="selected-venue-address">
-                  ${loc.address}
-                </div>
-              `
-              : ""
-            }
-            
-            </div>
+            ${meta ? `
+              <div class="selected-venue-meta">
+                ${meta}
+              </div>
+            ` : ""}
 
-          ${!hasImage
-            ? `
-              <button
-                class="fav-btn selected-fav"
-                data-id="${loc.id}"
-                aria-label="Favorite"
-              >
-                ♡
-              </button>
-            `
-            : ""
-          }
+            ${loc.address ? `
+              <div class="selected-venue-address">
+                ${loc.address}
+              </div>
+            ` : ""}
+
+          </div>
 
         </div>
 
-        ${loc.moment_note
-          ? `
-            <div class="selected-venue-note">
-              ${loc.moment_note}
-            </div>
-          `
-          : ""
-        }
-
-        ${momentTags
-          ? `
-            <div class="selected-venue-moments">
-              ${momentTags}
-            </div>
-          `
-          : ""
-        }
-        
-        ${venueDetails
-          ? `
-            <div class="selected-venue-details">
-              ${venueDetails}
-            </div>
-          `
-          : ""
-        }
-        
-                <button
+        <button
           class="selected-venue-plan"
           type="button"
           data-plan-venue="${loc.id}"
         >
-          <span>Plan Here</span>
+          <span class="detail-plan-label">
+
+            <svg width="19" height="19"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.6"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true">
+              <rect x="3" y="5" width="18" height="16" rx="3"/>
+              <path d="M7 3v4M17 3v4M3 10h18M12 13v5M9.5 15.5h5"/>
+            </svg>
+
+            Make a coffee plan
+
+          </span>
 
           <span class="selected-venue-plan-arrow">
             →
@@ -4905,21 +5176,16 @@ const venueDetails = uniqueFeatures.length
 
         <div class="selected-venue-actions">
 
-          ${web
-            ? `
-              <a
-                class="selected-venue-secondary"
-                href="${web}"
-                target="_blank"
-                rel="noopener"
-              >
-                Website
-              </a>
-            `
-            : `
-              <div></div>
-            `
-          }
+          ${web ? `
+            <a
+              class="selected-venue-secondary"
+              href="${web}"
+              target="_blank"
+              rel="noopener"
+            >
+              Website <span aria-hidden="true">↗</span>
+            </a>
+          ` : ""}
 
           <a
             class="selected-venue-secondary"
@@ -4927,10 +5193,53 @@ const venueDetails = uniqueFeatures.length
             target="_blank"
             rel="noopener"
           >
-            Directions
+            Directions <span aria-hidden="true">↗</span>
           </a>
 
         </div>
+
+        ${momentCards || loc.moment_note ? `
+          <div class="detail-section">
+
+            <div class="detail-section-heading">
+              THE PERFECT COFFEE BREAK FOR
+            </div>
+
+            ${momentCards ? `
+              <div class="detail-moment-list">
+                ${momentCards}
+              </div>
+            ` : ""}
+
+            ${loc.moment_note ? `
+              <div class="selected-venue-note">
+                ${loc.moment_note}
+              </div>
+            ` : ""}
+
+          </div>
+        ` : ""}
+
+        ${uniqueFeatures.length ? `
+          <div class="detail-section">
+
+            <div class="detail-section-heading">
+              THE DETAILS
+            </div>
+
+            <div class="selected-details-list">
+
+              ${uniqueFeatures.map(feature => `
+                <div class="selected-details-item">
+                  <span class="detail-check">✓</span>
+                  <span>${feature}</span>
+                </div>
+              `).join("")}
+
+            </div>
+
+          </div>
+        ` : ""}
 
       </div>
 
