@@ -5232,37 +5232,60 @@ document.addEventListener("click", e => {
   }
 
   /* -----------------------------
-     BACK FROM VENUE DETAIL
-  ----------------------------- */
+   BACK FROM VENUE DETAIL
+----------------------------- */
 
-  const backBtn = e.target.closest(".selected-venue-back");
+const backBtn = e.target.closest(".selected-venue-back");
 
-  if (backBtn) {
-    e.preventDefault();
-    e.stopPropagation();
+if (backBtn) {
+  e.preventDefault();
+  e.stopPropagation();
 
-    document.body.classList.remove("venue-detail-open");
+  document.body.classList.remove("venue-detail-open");
 
-    try {
-      map?.closeTooltip();
-    } catch(e) {}
+  try {
+    map?.closeTooltip();
+  } catch(e) {}
 
-    clearActiveMarker();
-    _lastFocusedVenueId = null;
+  clearActiveMarker();
+  _lastFocusedVenueId = null;
 
-    applyFiltersUnified();
+  const hasActiveLocation = !!_userLocationForDistance;
 
-    requestAnimationFrame(() => {
-      if (map) {
-        map.invalidateSize({
-          animate: false,
-          pan: false
-        });
-      }
-    });
+  const previousSuppressAutoFit = _suppressAutoFit;
 
-    return;
+  if (hasActiveLocation) {
+    _suppressAutoFit = true;
   }
+
+  try {
+    applyFiltersUnified();
+  } finally {
+    _suppressAutoFit = previousSuppressAutoFit;
+  }
+
+  requestAnimationFrame(() => {
+    if (map) {
+      map.invalidateSize({
+        animate: false,
+        pan: false
+      });
+
+      if (hasActiveLocation && _userLocationForDistance) {
+        map.setView(
+          [
+            _userLocationForDistance.lat,
+            _userLocationForDistance.lng
+          ],
+          15,
+          { animate: false }
+        );
+      }
+    }
+  });
+
+  return;
+}
 
   const favBtn = e.target.closest(".fav-btn");
   if (favBtn) {
