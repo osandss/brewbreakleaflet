@@ -1387,8 +1387,6 @@ body.venue-detail-open #map {
 body.venue-detail-open #bottom-panel {
   margin-top: -30px;
 
-  background: #2A211D;
-
   border-radius: 26px 26px 0 0;
 
   transition:
@@ -1396,6 +1394,8 @@ body.venue-detail-open #bottom-panel {
 }
 
 body.venue-detail-open #panel-body {
+  margin-top: 28px;
+
   overflow-y: auto;
   -webkit-overflow-scrolling: touch;
 
@@ -1956,7 +1956,7 @@ body.venue-detail-open .selected-venue-card .fav-btn.selected-fav.is-fav {
 ========================================================= */
 
 #results .compact-detail {
-  padding: 28px 18px 24px;
+  padding: 2px 18px 22px;
   box-sizing: border-box;
 }
 
@@ -1967,7 +1967,7 @@ body.venue-detail-open .selected-venue-card .fav-btn.selected-fav.is-fav {
   grid-template-columns: 44px minmax(0, 1fr) 44px;
   align-items: center;
   gap: 10px;
-  margin-bottom: 18px;
+  margin-bottom: 10px;
 }
 
 .compact-detail .detail-eyebrow {
@@ -2025,12 +2025,12 @@ body.venue-detail-open .selected-venue-card .fav-btn.selected-fav.is-fav {
 }
 
 #results .compact-detail .selected-venue-image-wrap {
-  flex: 0 0 86px;
-  width: 86px;
-  height: 92px;
+  flex: 0 0 80px;
+  width: 80px;
+  height: 84px;
   margin: 0;
 
-  border-radius: 12px;
+  border-radius: 11px;
   border: 1px solid rgba(198,165,143,.12);
   box-sizing: border-box;
 
@@ -2082,7 +2082,7 @@ body.venue-detail-open .selected-venue-card .fav-btn.selected-fav.is-fav {
 
 #results .compact-detail .selected-venue-plan {
   min-height: 48px;
-  margin-top: 18px;
+  margin-top: 14px;
   padding: 0 15px;
 
   background: #F1E5DC;
@@ -2139,15 +2139,14 @@ body.venue-detail-open .selected-venue-card .fav-btn.selected-fav.is-fav {
 }
 
 /* ─── INFORMATION SECTIONS ─── */
-
 .compact-detail .detail-section {
-  margin-top: 20px;
-  padding-top: 16px;
+  margin-top: 16px;
+  padding-top: 12px;
   border-top: 1px solid rgba(227,199,179,.12);
 }
 
 .compact-detail .detail-section-heading {
-  margin-bottom: 12px;
+  margin-bottom: 9px;
   color: #C6A58F;
   font-size: 10px;
   font-weight: 600;
@@ -2160,31 +2159,31 @@ body.venue-detail-open .selected-venue-card .fav-btn.selected-fav.is-fav {
 .compact-detail .detail-moment-list {
   display: flex;
   flex-direction: column;
-  gap: 7px;
+  gap: 6px;
 }
-
+    
 .compact-detail .detail-moment-card {
   display: flex;
   align-items: center;
-  gap: 11px;
+  gap: 10px;
 
-  padding: 10px;
+  padding: 8px 10px;
   background: #3B2D27;
   border: 1px solid rgba(198,165,143,.14);
-  border-radius: 12px;
+  border-radius: 11px;
 }
 
 .compact-detail .detail-moment-icon {
-  flex: 0 0 38px;
-  width: 38px;
-  height: 38px;
+  flex: 0 0 34px;
+  width: 34px;
+  height: 34px;
 
   display: flex;
   align-items: center;
   justify-content: center;
 
   background: #514037;
-  border-radius: 10px;
+  border-radius: 9px;
   color: #E3C7B3;
 }
 
@@ -5202,7 +5201,7 @@ function renderSelectedVenue(loc) {
           <div class="detail-section">
 
             <div class="detail-section-heading">
-              THE PERFECT COFFEE BREAK FOR
+              PERFECT FOR
             </div>
 
             ${momentCards ? `
