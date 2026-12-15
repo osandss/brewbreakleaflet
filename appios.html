@@ -5083,14 +5083,14 @@ function fitInitialView(){
   const panelH = panel ? panel.getBoundingClientRect().height : 0;
 
   const defaultBounds = L.latLngBounds(
-    [40.705, -74.045],
-    [40.855, -73.92]
+    [40.715, -74.025],
+    [40.835, -73.940]
   );
 
   map.fitBounds(defaultBounds, {
     paddingTopLeft: [22, window.SipSober?.isEmbed ? 68 : 105],
     paddingBottomRight: [22, Math.min(panelH, 190) + 34],
-    maxZoom: 12.4,
+    maxZoom: 13,
     animate: false
   });
 }
